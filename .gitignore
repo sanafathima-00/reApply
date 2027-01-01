@@ -1,0 +1,12 @@
+/profile.md
+/knowledge/
+/config/reapply.json
+/reapply-data/
+/tmp*/
+.env
+.env.*
+__pycache__/
+*.py[cod]
+*.pdf
+*.docx
+*.zip

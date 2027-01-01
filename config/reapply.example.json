@@ -1,0 +1,334 @@
+{
+  "version": "2026-12-simplified",
+  "candidate_source": "profile.md",
+  "target_roles": [
+    "Founding Engineer",
+    "Software Engineer",
+    "SDE",
+    "SWE",
+    "Backend Engineer",
+    "AI Engineer",
+    "Applied AI Engineer",
+    "Product AI Engineer",
+    "Product Engineer",
+    "Forward Deployed Engineer",
+    "Full Stack Engineer",
+    "Full Stack AI Engineer",
+    "LLM Engineer",
+    "Agentic AI Engineer",
+    "Machine Learning Engineer",
+    "Applied ML Engineer",
+    "Graduate Engineer",
+    "New Grad",
+    "Junior Engineer",
+    "Associate Engineer",
+    "equivalent early-career engineering roles"
+  ],
+  "preferred_domains": [
+    "LLMs and AI agents",
+    "Voice AI and real-time systems",
+    "Developer tools",
+    "AI infrastructure",
+    "Applied AI",
+    "Backend-heavy products",
+    "Automation",
+    "AI-native platforms"
+  ],
+  "experience": {
+    "preferred_years": [
+      0,
+      1
+    ],
+    "accepted_up_to_years": 2,
+    "review_actual_responsibilities": true
+  },
+  "company_preferences": {
+    "all_stages_and_sizes_accepted": true,
+    "funding_required": false,
+    "prefer": [
+      "credible product",
+      "funding",
+      "financial stability",
+      "career growth"
+    ]
+  },
+  "geography": {
+    "highest_preference": "US employer-sponsored relocation",
+    "remote": "India eligibility must be verified",
+    "relocation": [
+      "United States",
+      "Canada",
+      "United Kingdom",
+      "Ireland",
+      "Germany",
+      "Europe",
+      "other Western countries"
+    ],
+    "india": "remote preferred; Bangalore onsite and hybrid accepted",
+    "excluded_regions": [
+      "Africa",
+      "Middle East"
+    ],
+    "uae": "user review",
+    "unknown_sponsorship": "verify before proceeding",
+    "us_working_hours": "report IST hours and obtain user confirmation"
+  },
+  "employment": {
+    "accepted": [
+      "FULL_TIME",
+      "PART_TIME",
+      "CONTRACT",
+      "CONTRACT_TO_HIRE"
+    ],
+    "excluded": [
+      "INTERNSHIP",
+      "FREELANCE_GIG"
+    ]
+  },
+  "exclusions": {
+    "title_keywords": [
+      "qa engineer",
+      "quality assurance",
+      "test engineer",
+      "sdet",
+      "automation tester",
+      "manual tester",
+      "devops",
+      "site reliability",
+      "sre",
+      "sales engineer",
+      "pre-sales",
+      "presales",
+      "account executive",
+      "support engineer",
+      "customer support",
+      "technical support",
+      "solutions consultant"
+    ],
+    "industries": [
+      "crypto",
+      "web3",
+      "blockchain",
+      "defi",
+      "nft",
+      "gambling",
+      "betting",
+      "casino",
+      "adult",
+      "tobacco",
+      "vaping",
+      "political",
+      "campaign tech",
+      "trading",
+      "hft",
+      "high-frequency",
+      "quant trading",
+      "insurance",
+      "insurtech",
+      "defence",
+      "defense",
+      "military",
+      "weapons"
+    ],
+    "company_types": [
+      "it services",
+      "outsourcing",
+      "staffing",
+      "consultancy",
+      "body shop",
+      "service company"
+    ],
+    "schedule_keywords": [
+      "6 days",
+      "six days",
+      "6-day",
+      "7 days a week",
+      "seven days",
+      "night shift",
+      "rotational night",
+      "graveyard shift"
+    ]
+  },
+  "compensation": "Research current market compensation by role, location, experience and employment type. Do not invent a minimum; 5–10% flexibility requires user approval. Preserve visa salary requirements.",
+  "freshness": "Verify the opening is active and accepting applications; treat unknown posting age as unverified, not a fabricated date.",
+  "ranking": [
+    "HIGH",
+    "MEDIUM",
+    "LOW"
+  ],
+  "primary_sources": [
+    {
+      "name": "YC Job Board",
+      "kind": "job_board",
+      "url": "https://www.workatastartup.com/jobs"
+    },
+    {
+      "name": "Lenny's Job Board",
+      "kind": "job_board",
+      "url": "https://www.lennysjobs.com/"
+    },
+    {
+      "name": "Breakout List",
+      "kind": "company_discovery",
+      "url": "https://breakoutlist.com/"
+    },
+    {
+      "name": "Hacker News Who's Hiring",
+      "kind": "job_board",
+      "url": "https://news.ycombinator.com/submitted?id=whoishiring"
+    },
+    {
+      "name": "airtable",
+      "kind": "job_board",
+      "url": "https://airtable.com/"
+    },
+    {
+      "name": "Founders You Should Know",
+      "kind": "company_discovery",
+      "url": "https://foundersysk.com/database"
+    },
+    {
+      "name": "Ramp Vendor Reports",
+      "kind": "company_discovery",
+      "url": "https://ramp.com/vendors"
+    },
+    {
+      "name": "a16z Build",
+      "kind": "company_discovery_and_jobs",
+      "url": "https://a16zjobs.substack.com/",
+      "resources": [
+        {
+          "name": "a16z Jobs Newsletter",
+          "url": "https://a16zjobs.substack.com/",
+          "purpose": "startup jobs, funding announcements and company discovery; inspect public issues and relevant received Gmail newsletter emails"
+        },
+        {
+          "name": "a16z Portfolio Job Board",
+          "url": "https://jobs.a16z.com/",
+          "purpose": "direct job discovery using relevant title, location, remote, stage and freshness filters"
+        },
+        {
+          "name": "a16z Build Community",
+          "url": "https://build.a16z.com/community",
+          "purpose": "early-stage opportunities, networking and relevant professional events"
+        }
+      ]
+    },
+    {
+      "name": "Next Play Newsletter",
+      "kind": "company_discovery_and_jobs",
+      "url": "https://nextplay.so/"
+    },
+    {
+      "name": "Cosign",
+      "kind": "company_discovery_and_jobs",
+      "url": "https://cosign.co/"
+    },
+    {
+      "name": "Remote100K",
+      "kind": "job_board",
+      "url": "https://remote100k.com/"
+    },
+    {
+      "name": "We Work Remotely",
+      "kind": "job_board",
+      "url": "https://weworkremotely.com/"
+    },
+    {
+      "name": "Arc",
+      "kind": "job_board",
+      "url": "https://arc.dev/"
+    },
+    {
+      "name": "Wellfound",
+      "kind": "job_board",
+      "url": "https://wellfound.com/"
+    },
+    {
+      "name": "Working Nomads",
+      "kind": "job_board",
+      "url": "https://www.workingnomads.com/"
+    },
+    {
+      "name": "Remote OK",
+      "kind": "job_board",
+      "url": "https://remoteok.com/"
+    },
+    {
+      "name": "NoDesk",
+      "kind": "job_board",
+      "url": "https://nodesk.co/"
+    },
+    {
+      "name": "SkipTheDrive",
+      "kind": "job_board",
+      "url": "https://www.skipthedrive.com/"
+    },
+    {
+      "name": "HiringCafe",
+      "kind": "job_board",
+      "url": "https://hiring.cafe/"
+    },
+    {
+      "name": "Built In",
+      "kind": "job_board",
+      "url": "https://builtin.com/"
+    },
+    {
+      "name": "DailyRemote",
+      "kind": "job_board",
+      "url": "https://dailyremote.com/"
+    },
+    {
+      "name": "Jobspresso",
+      "kind": "job_board",
+      "url": "https://jobspresso.co/"
+    },
+    {
+      "name": "JustRemote",
+      "kind": "job_board",
+      "url": "https://justremote.co/"
+    },
+    {
+      "name": "LinkedIn Jobs",
+      "kind": "job_board",
+      "url": "https://www.linkedin.com/jobs/"
+    },
+    {
+      "name": "Official company career pages and ATS listings",
+      "kind": "official"
+    }
+  ],
+  "outreach": {
+    "max_distinct_companies_per_day": 5,
+    "recipients_per_company": 1,
+    "company_first_allowed": true,
+    "send": "user only"
+  },
+  "follow_up": {
+    "default_calendar_days": 3,
+    "alternative_calendar_days": 4,
+    "max_follow_ups": 1,
+    "cancel_on_reply": true
+  },
+  "daily_run": {
+    "time": "19:00",
+    "timezone": "Asia/Kolkata",
+    "linkedin_no_note_invitations": true
+  },
+  "application": {
+    "default_resume_pdf": "C:/path/to/authorized-resume.pdf",
+    "daily_limit": null,
+    "submission": "user only",
+    "master_resume_default": true
+  },
+  "sheets": {
+    "workbook_name": "Your Reapply spreadsheet",
+    "spreadsheet_id": "",
+    "spreadsheet_url": "",
+    "active_tabs": [
+      "V2 Opportunities",
+      "V2 Outreach"
+    ]
+  }
+}

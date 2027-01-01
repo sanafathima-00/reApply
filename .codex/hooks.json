@@ -1,0 +1,1 @@
+{"hooks":{"PreToolUse":[{"matcher":"Write|Edit|MultiEdit|NotebookEdit|Bash|PowerShell|mcp__.*","hooks":[{"type":"command","command":"python 'D:\\Programming\\reApply\\.codex\\hooks\\guard_external.py'","timeout":15}]}]}}

@@ -1,0 +1,24 @@
+{
+  "permissions": {
+    "deny": [
+      "Edit(knowledge/resumes/master/Sana Resume (Master 2026-11).docx)",
+      "Edit(knowledge/resumes/master/Sana Resume (Master 2026-11).pdf)",
+      "Edit(reapply-data/ops/**)",
+      "Edit(reapply-data/state/**)"
+    ]
+  },
+  "hooks": {
+    "PreToolUse": [
+      {
+        "matcher": "Write|Edit|MultiEdit|NotebookEdit|Bash|PowerShell|mcp__.*",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "python \"$CLAUDE_PROJECT_DIR/.codex/hooks/guard_external.py\"",
+            "timeout": 15
+          }
+        ]
+      }
+    ]
+  }
+}
