@@ -5,9 +5,6 @@ Reapply is a local, agent-assisted job-search workspace. It discovers and checks
 ## Architecture
 
 ```mermaid
-## Reapply — Daily Operational Workflow
-
-```mermaid
 flowchart TD
     A["⏰ Daily Trigger — 7 PM IST"] --> B["🔎 Discover Jobs"]
     B --> C["Analyse Job Description"]
@@ -85,7 +82,6 @@ flowchart TD
     class U,V,AG,AH human
     class DB storage
     class E blocked
-```
 ```
 
 The [nine canonical skills](.agents/skills/) guide the [three workflows](workflows/). The Python helpers cover eligibility policy and deduplication. The optional runtime hook provides an additional safeguard on supported hosts. Google Sheets is the sole operational record.
