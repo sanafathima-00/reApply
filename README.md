@@ -2,84 +2,93 @@
 
 Reapply is a local, agent-assisted job-search workspace. It discovers and checks openings, prepares applications for review, drafts outreach, and tracks verified outcomes in Google Sheets. The user submits applications and sends messages.
 
-## Architecture
+## Reapply — Daily Operational Workflow
 
 ```mermaid
-flowchart TD
-    A["⏰ Daily Trigger — 7 PM IST"] --> B["🔎 Discover Jobs"]
-    B --> C["Analyse Job Description"]
-    C --> D{"Eligibility and<br/>duplicate checks passed?"}
+flowchart LR
+    subgraph S1["01 · Discovery"]
+        direction TB
+        A["7 PM IST"] --> B["Discover jobs"]
+        B --> C["Analyse JD"]
+        C --> D{"Eligible and unique?"}
+        D -->|No| E["Skip and log"]
+    end
 
-    D -->|No| E["Skip and record reason"]
-    D -->|Yes| F["Compare JD with resume<br/>and profile.md"]
+    subgraph S2["02 · Resume"]
+        direction TB
+        F["Compare JD and resume"] --> G{"Resume fits?"}
+        G -->|Yes| H["Use existing PDF"]
+        G -->|No| I["Tailor in Word Online"]
+        I --> J["Validate with profile.md"]
+        J --> K["Export company-specific PDF"]
+    end
 
-    F --> G{"Resume fits JD?"}
-    G -->|Yes| H["Use existing resume"]
-    G -->|No| I["Tailor resume in MS Word Online"]
-    I --> J["Verify facts against profile.md"]
-    J --> K["Export tailored PDF"]
-    K --> L["Sana Resume (CompanyName).pdf"]
+    subgraph S3["03 · Application"]
+        direction TB
+        L["Fill application form"] --> M["Draft required answers"]
+        M --> N["HumanizeAI"]
+        N --> O{"ZeroGPT < 10%?"}
+        O -->|No| M
+        O -->|Yes| P["Verify and enter answers"]
+        P --> Q["Application ready"]
+        Q --> R["Review and submit"]
+    end
 
-    H --> M["Fill application form"]
-    L --> M
+    subgraph S4["04 · Networking"]
+        direction TB
+        S["Find LinkedIn contacts"]
+        S --> T["Connect without note"]
+        T --> U["Select top 5 opportunities"]
+        U --> V["Identify best recipient"]
+        V --> W["ContactOut email discovery"]
+    end
 
-    M --> N{"Written answers required?"}
-    N -->|No| S["Application ready for review"]
-    N -->|Yes| O["Draft application content"]
-    O --> P["HumanizeAI"]
-    P --> Q["ZeroGPT verification"]
-    Q --> R{"AI score below 10%?"}
-    R -->|No| O
-    R -->|Yes| T["Verify facts and enter content"]
-    T --> S
+    subgraph S5["05 · Cold Outreach"]
+        direction TB
+        X["Draft personalized email"]
+        X --> Y["HumanizeAI"]
+        Y --> Z{"ZeroGPT < 10%?"}
+        Z -->|No| X
+        Z -->|Yes| AA["Verify and save Gmail draft"]
+        AA --> AB["Review and send"]
+    end
 
-    S --> U["👤 Sana reviews application"]
-    U --> V["Sana submits application"]
+    subgraph S6["06 · Follow-ups"]
+        direction TB
+        AC["Notify ChatGPT Dot"]
+        AC --> AD["Wait 3–4 days"]
+        AD --> AE{"Response received?"}
+        AE -->|Yes| AF["Cancel follow-up"]
+        AE -->|No| AG["Remind"]
+    end
 
-    S --> W["Find relevant LinkedIn contacts"]
-    W --> X["Send connection request without note"]
+    D -->|Yes| F
+    H --> L
+    K --> L
+    Q --> S
+    W --> X
+    AB --> AC
 
-    S --> Y["Select up to five best opportunities"]
-    Y --> Z["Identify most relevant recipient"]
-    Z --> AA["Find professional email using ContactOut"]
-    AA --> AB["Draft personalized cold email"]
-    AB --> AC["HumanizeAI"]
-    AC --> AD["ZeroGPT verification"]
-    AD --> AE{"AI score below 10%?"}
-    AE -->|No| AB
-    AE -->|Yes| AF["Verify facts and save Gmail draft"]
+    DB[("Google Sheets · Operational Source of Truth")]
+    REPORT["Daily Review Report"]
 
-    AF --> AG["👤 Sana reviews email"]
-    AG --> AH["Sana sends email"]
-    AH --> AI["Confirm sending"]
-    AI --> AJ["☁️ Request Cloudy reminder"]
-    AJ --> AK["Wait 3–4 calendar days"]
-    AK --> AL{"Response received?"}
-    AL -->|Yes| AM["Cancel follow-up"]
-    AL -->|No| AN["Remind Sana to follow up"]
+    S1 -.-> DB
+    S2 -.-> DB
+    S3 -.-> DB
+    S4 -.-> DB
+    S5 -.-> DB
+    S6 -.-> DB
+    DB --> REPORT
 
-    E --> DB[("📊 Google Sheets")]
-    S --> DB
-    V --> DB
-    X --> DB
-    AF --> DB
-    AH --> DB
-    AM --> DB
-    AN --> DB
-
-    DB --> REPORT["📋 Daily Consolidated Report"]
-
-    classDef trigger fill:#312e81,stroke:#818cf8,color:#fff
     classDef automated fill:#172554,stroke:#60a5fa,color:#fff
     classDef decision fill:#422006,stroke:#fbbf24,color:#fff
     classDef human fill:#14532d,stroke:#4ade80,color:#fff
     classDef storage fill:#3b0764,stroke:#c084fc,color:#fff
     classDef blocked fill:#450a0a,stroke:#f87171,color:#fff
 
-    class A trigger
-    class B,C,F,H,I,J,K,L,M,O,P,Q,T,S,W,X,Y,Z,AA,AB,AC,AD,AF,AI,AJ,AK,AM,AN,REPORT automated
-    class D,G,N,R,AE,AL decision
-    class U,V,AG,AH human
+    class A,B,C,F,H,I,J,K,L,M,N,P,Q,S,T,U,V,W,X,Y,AA,AC,AD,AF,AG,REPORT automated
+    class D,G,O,Z,AE decision
+    class R,AB human
     class DB storage
     class E blocked
 ```
